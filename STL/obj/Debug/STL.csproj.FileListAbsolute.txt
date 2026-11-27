@@ -1,0 +1,13 @@
+C:\Users\User\source\repos\stl\STL\obj\Debug\STL.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\stl\STL\obj\Debug\STL.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\stl\STL\bin\Debug\STL.pdb
+C:\Users\User\source\repos\stl\STL\obj\Debug\STL.pdb
+C:\Users\User\source\repos\stl\STL\obj\Debug\STL.Editor.Editor.resources
+C:\Users\User\source\repos\stl\STL\obj\Debug\STL.csproj.GenerateResource.cache
+C:\Users\User\source\repos\stl\STL\bin\Debug\STL.exe.config
+C:\Users\User\source\repos\stl\STL\bin\Debug\STL.exe
+C:\Users\User\source\repos\stl\STL\obj\Debug\STL.exe
+C:\Users\User\source\repos\stl\STL\bin\Debug\STLIO.exe
+C:\Users\User\source\repos\stl\STL\bin\Debug\STLIO.pdb
+C:\Users\User\source\repos\stl\STL\bin\Debug\STLIO.exe.config
+C:\Users\User\source\repos\stl\STL\obj\Debug\STL.csproj.Up2Date

@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\stl\STLIO\obj\Debug\STLIO.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\stl\STLIO\obj\Debug\STLIO.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\stl\STLIO\bin\Debug\STLIO.exe.config
+C:\Users\User\source\repos\stl\STLIO\bin\Debug\STLIO.exe
+C:\Users\User\source\repos\stl\STLIO\bin\Debug\STLIO.pdb
+C:\Users\User\source\repos\stl\STLIO\obj\Debug\STLIO.exe
+C:\Users\User\source\repos\stl\STLIO\obj\Debug\STLIO.pdb

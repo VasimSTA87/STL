@@ -1,0 +1,63 @@
+
+a = 9
+r = 2
+write 9*8 + "34"
+
+t = newArray(2)
+
+writeln a*2
+
+
+
+
+
+
+/*input = "2+2"
+chars = stringToArray("2+2")
+aPos = 0
+Numbers = newArray(1 2 3)
+
+function addtoar(array item) {
+	size = len(array)
+	size = size + 1
+	_newArray = newArray(size)
+	_newArray[size] = item
+	return _newArray
+}
+
+	function AddNum(num) {
+		addtoar(Numbers num)
+	}
+
+AddNum(5)
+writeln Numbers
+
+function Contains(a b) {
+	write "len is:"
+	writeln len(a)
+	for i = 0 i < len(a) i = i + 1 {
+		array = stringToArray(a)
+		
+		if array[i] == b return 1
+	}
+	return 0
+}
+
+nums = "01234567890"
+function isNumber(sym) {
+	return Contains(nums sym)
+}
+function parseOperator() { return 0 }
+function parseNum(text) {
+	array = stringToArray(text)
+	writeln "IS: " + isNumber(text[0])
+}
+
+for i = 0 i < len(chars) i = i + 1 {
+	parseNum(chars[i])
+}
+
+
+
+
+*/
